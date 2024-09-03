@@ -24,3 +24,7 @@ Pero surge un problema, supongamos que tengo paises [España, Alemania, Francia]
 
 ### Variables dummy o one hot encoder
 Es una forma de traducir una categoría que no tiene orden(puramente categorica) a un conjunto de tantas columnas como categorias existan, las filas cada columna se llenan con 0 y 1, haciendo referencia a la categoría que pertenece el dato
+
+### Dividir dataset en entrenamiento y test
+La idea es que el algorito aprenda y sea capaz de predecir mediante patrones, no que se aprendo los valores de memoria (el conocido sobre ajuste o over fiting).
+Por lo tanto el 70 u 80% del conjunto de datos que tenemos se utilizará para crear un modelo (**fase de entrenamiento**), el restante se usará para evaluar (**fase de testing**)
