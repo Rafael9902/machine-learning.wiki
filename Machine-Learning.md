@@ -28,3 +28,11 @@ Es una forma de traducir una categoría que no tiene orden(puramente categorica)
 ### Dividir dataset en entrenamiento y test
 La idea es que el algorito aprenda y sea capaz de predecir mediante patrones, no que se aprendo los valores de memoria (el conocido sobre ajuste o over fiting).
 Por lo tanto el 70 u 80% del conjunto de datos que tenemos se utilizará para crear un modelo (**fase de entrenamiento**), el restante se usará para evaluar (**fase de testing**)
+
+### Escalar datos
+Para saber si un dato se aproxima a otro, se usa lo que en matematicas se conoce como la distancia euclidea.
+Escalar significa normalizar(para que los datos esten en el mismo rango de valores) un ejemplo es escalar entre -1 y 1, donde la edad menor va a -1 y la mayor a 1.
+
+Hay 2 conceptos:
+- Estandarización
+- Normalización
