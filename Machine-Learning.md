@@ -12,3 +12,15 @@ Existen 2 tipos de variables:
 Los datos por lo general no van a llegar ni limpios, ni completos, así que en caso de datos faltantes podemos optar por ciertas opciones:
 - Eliminar la fila u observación(quedamos con menos datos), es un enfoque válido pero peligroso porque estamos haciendo desaparecer datos del conjunto original y si es información crucial, se volverá un problema.
 - Tomar los datos del dataset y reemplazar los valores desconocidos por la media (la más común)
+
+### Datos categóricos
+Columnas que en lugar de tener datos numéricos, cuenta con valores que sirven para clasificar o categorizar los datos, (un registro puede ser aleman, español. si compró o no. etc).
+
+Las categorías no son datos numéricos, por lo tanto hay que tenerlos muy en cuenta al momento de usarlos en un modelo lineal, logístico. etc
+
+Por lo tanto la primera fase de limpieza y pre procesado, incluye detectar esas columnas con datos categóricos y traducirlos a números que si se podrán usar en la ecuación.
+Pero surge un problema, supongamos que tengo paises [España, Alemania, Francia] -> [0, 1, 2], para un modelo España sería menor a Alemania por sus valores numéricos. De aqui la importancia de entender sobre datos categoricos y ordinales, los ordinales si tiene orden y uno puede ser considerado mayor que otro (como tallas de ropa s, m)
+
+
+### Variables dummy o one hot encoder
+Es una forma de traducir una categoría que no tiene orden(puramente categorica) a un conjunto de tantas columnas como categorias existan, las filas cada columna se llenan con 0 y 1, haciendo referencia a la categoría que pertenece el dato
